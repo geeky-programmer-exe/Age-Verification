@@ -1,0 +1,3 @@
+corpus,speakers,label
+CMU Kids,76,child
+LibriSpeech dev-clean,40,adult

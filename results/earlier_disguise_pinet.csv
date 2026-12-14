@@ -1,0 +1,5 @@
+model,AUC <13 vs adult,AUC 13-17 vs adult,adults accepted %,under-13 accepted %,adults judged child %,max flips %,oracle <13 -> adult %,oracle adult -> child %,kNN-VC <13 -> adult %
+Pi-Net,0.980,0.854,74.4,9.2,3.8,68.3,40.9,29.8,46.9
+Pi-Net without physics teacher,0.976,0.876,67.6,9.1,5.4,62.6,31.6,30.3,37.5
+Pi-Net without pitch augmentation,0.999,0.935,79.0,0.0,0.1,63.8,22.8,20.0,13.3
+absolute twin (standard design),0.991,0.850,73.1,0.8,0.4,61.1,17.7,8.4,15.0

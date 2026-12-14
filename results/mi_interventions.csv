@@ -1,0 +1,7 @@
+condition,physics_predicts,mean_delta_logit,ci_low,ci_high,children,adults,agrees
+pitch +4 st,-,-0.147,-0.325,0.057,0.804,-1.098,False
+pitch -4 st,+,1.587,1.441,1.731,1.580,1.593,True
+formants +10% (shorter tract),-,-0.279,-0.393,-0.163,0.019,-0.577,True
+formants -10% (longer tract),+,1.077,0.875,1.261,2.037,0.117,True
+tempo +15% (faster),+,0.452,0.380,0.532,0.611,0.294,True
+tempo -15% (slower),-,-0.091,-0.179,-0.005,0.274,-0.456,True

@@ -1,0 +1,7 @@
+model,utt_AUC,speaker_AUC,children accepted as adult %,adults accepted %
+WavLM probe,0.990,0.997,34.590,99.25
+WavLM probe + physics (equal-weight),0.993,0.993,3.499,97.75
+WavLM sequential concept bottleneck,0.984,0.991,17.227,97.50
+physics + XGBoost,0.961,0.983,0.808,73.75
+physics NAM (monotone),0.947,0.970,1.211,67.00
+CNN on log-mel,0.964,0.965,19.785,94.25

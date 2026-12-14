@@ -1,0 +1,7 @@
+baseline utterance AUC 0.979
+remove log_f0      direction: 0.979
+remove log_vtl     direction: 0.979
+remove artic_rate  direction: 0.979
+remove all three physics directions: 0.979
+remove 1 random direction: 0.979 (5th pct 0.978);  3 random: 0.979 (5th pct 0.978)
+share of the age head aligned with the physics subspace: 0.13 (random 3-D subspace: ~0.22)

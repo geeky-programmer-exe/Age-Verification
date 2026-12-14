@@ -1,0 +1,12 @@
+feature,WavLM physics concept bottleneck,WavLM sequential concept bottleneck
+log_vtl,0.305,0.882
+log_f0,0.271,0.972
+f0_range_st,0.272,0.476
+log_f2_f1,0.799,0.877
+log_f3_f2,0.717,0.814
+hnr,0.878,0.920
+jitter,0.755,0.806
+shimmer,0.833,0.883
+tilt_db_oct,0.645,0.846
+artic_rate,0.106,0.854
+pause_frac,0.894,0.935

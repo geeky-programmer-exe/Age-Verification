@@ -1,0 +1,12 @@
+feature,physics NAM (exact SHAP),physics XGBoost (TreeSHAP),WavLM concept bottleneck (exact SHAP)
+log_f0,0.328,0.296,0.206
+tilt_db_oct,0.131,0.164,0.098
+log_vtl,0.127,0.077,0.196
+hnr,0.083,0.076,0.031
+pause_frac,0.076,0.084,0.048
+artic_rate,0.075,0.099,0.199
+shimmer,0.065,0.075,0.057
+jitter,0.043,0.039,0.063
+log_f3_f2,0.040,0.048,0.040
+log_f2_f1,0.017,0.023,0.037
+f0_range_st,0.015,0.020,0.025

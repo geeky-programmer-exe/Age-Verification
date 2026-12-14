@@ -1,0 +1,11 @@
+result,check,claim,evidence
+FAIL,G1,the closed-form privacy-accuracy function predicts measured accuracy within 0.03 for every model and budget,max |measured - theory| = 0.034
+PASS,G2,speaker identification from every C-bit release stays at or below its Fano bound,all releases within their Fano bound
+PASS,G3,the pretrained encoder is the strongest single age model (highest utterance AUC),best single model: WavLM + physics (stacked)
+PASS,G4,a physics bottleneck on the pretrained encoder costs <= 0.02 AUC,probe - bottleneck = -0.001
+PASS,G5,every full representation identifies speakers >= 5x more often than its own 2-bit release,smallest ratio 16.3x
+PASS,G6,stacked physics + deep fusion has the highest speaker AUC of all models (audited labels),best speaker AUC: WavLM + physics (stacked) (1.000) vs best single WavLM physics concept bottleneck (1.000)
+PASS,G7,the physiological audit raises the best single model's speaker AUC,WavLM physics concept bottleneck: 0.984 -> 1.000
+PASS,G8,sequential bottleneck faithful for pitch and VTL,"pitch r 0.97, VTL r 0.88"
+PASS,G9,"decision releases plateau, score releases grow",x1.46 vs x1.62 from 1 to 5 releases
+PASS,G10,a physics-containing model transfers with a smaller AUC drop,-0.044 vs deep-only 0.003

@@ -1,0 +1,6 @@
+model,in_domain_minus_transfer_speaker_AUC
+physics + XGBoost,-0.044
+physics NAM (monotone),-0.026
+CNN on log-mel,0.026
+WavLM probe,0.003
+WavLM sequential concept bottleneck,-0.034

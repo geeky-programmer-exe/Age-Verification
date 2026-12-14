@@ -1,0 +1,11 @@
+model,speaker_AUC,utt_AUC
+WavLM physics concept bottleneck,0.984,0.975
+WavLM probe (pretrained),0.983,0.974
+WavLM + physics (stacked),0.968,0.962
+CNN on log-mel (from scratch),0.928,0.917
+CNN + physics (stacked),0.925,0.915
+MFCC stats + XGBoost,0.924,0.898
+MFCC stats + logistic regression,0.902,0.870
+physics NAM (monotone),0.874,0.829
+physics + XGBoost,0.874,0.832
+physics + logistic regression,0.851,0.819

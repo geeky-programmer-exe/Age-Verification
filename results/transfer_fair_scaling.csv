@@ -1,0 +1,4 @@
+model,children_accepted_utt_pct,children_accepted_spk_pct,adults_accepted_utt_pct,adults_accepted_spk_pct,utt_AUC
+WavLM probe,34.6,35.5,99.2,100.0,0.990
+physics + XGBoost,0.8,1.3,73.8,77.5,0.961
+WavLM + physics (training-data scaling only),8.2,3.9,98.2,100.0,0.993
